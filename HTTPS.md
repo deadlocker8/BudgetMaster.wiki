@@ -12,4 +12,4 @@
 
 ### Step 4: Move keystore file to desired location
 
-### Step 5: Update the server settings.json with path tp keystore file and keystore password
+### Step 5: Update the server settings.json with path to keystore file and keystore password
