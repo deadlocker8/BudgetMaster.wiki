@@ -1,5 +1,5 @@
 # Local Server
-Install BudgetMaster only on your system (no connections from other clients allowed).
+Install BudgetMaster only on your local system (no connections from other clients allowed, local server will be started by BudgetmasterClient if needed).
 
 ### Step 1: Start BudgetMaster
 
