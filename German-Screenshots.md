@@ -22,4 +22,6 @@
 
 ![bericht_2](https://user-images.githubusercontent.com/16324894/31136274-01ad2d5c-a868-11e7-919a-aba71f60ea95.jpg)  
 
-![einstellungen](https://user-images.githubusercontent.com/16324894/31136278-070d8eea-a868-11e7-8541-6c478d6e084a.png)
+![einstellungen_lokal](https://user-images.githubusercontent.com/16324894/34037977-f2a16574-e18a-11e7-93ba-32f4d66631e5.png)
+
+![einstellungen_online](https://user-images.githubusercontent.com/16324894/34037976-f2844cc8-e18a-11e7-84a4-2af35c8df71a.png)
