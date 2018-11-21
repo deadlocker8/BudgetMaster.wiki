@@ -1,8 +1,10 @@
 Welcome to the BudgetMaster wiki!
 
 
-## [Server Installation](https://github.com/deadlocker8/BudgetMaster/wiki/Server-Installation)
+## [Installation](https://github.com/deadlocker8/BudgetMaster/wiki/Installation)
 
-## [English Screenshots](https://github.com/deadlocker8/BudgetMaster/wiki/English-Screenshots)
+## [Screenshots Light Theme](https://github.com/deadlocker8/BudgetMaster/wiki/Screenshots-Light-Theme)
 
-## [German Screenshots](https://github.com/deadlocker8/BudgetMaster/wiki/German-Screenshots)
+## [Screenshots Dark Theme](https://github.com/deadlocker8/BudgetMaster/wiki/Screenshots-Dark-Theme)
+
+## [Forgot Pasword](https://github.com/deadlocker8/BudgetMaster/wiki/Forgot-Password)
