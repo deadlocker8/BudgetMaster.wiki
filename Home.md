@@ -7,4 +7,4 @@ Welcome to the BudgetMaster wiki!
 
 ## [Screenshots Dark Theme](https://github.com/deadlocker8/BudgetMaster/wiki/Screenshots-Dark-Theme)
 
-## [Forgot Pasword](https://github.com/deadlocker8/BudgetMaster/wiki/Forgot-Password)
+## [Forgot Password](https://github.com/deadlocker8/BudgetMaster/wiki/Forgot-Password)
