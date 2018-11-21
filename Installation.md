@@ -8,7 +8,11 @@ BudgetMaster will automatically create a default settings file on first start.
 * Navigate to `your_home_directory/Deadlocker/BudgetMaster/`
 * Open the file `settings.properties` with your default text editor
 * Change the server port if you want
-* [Enable HTTPS/SSL](https://github.com/deadlocker8/BudgetMaster/wiki/HTTPS)
+* [Get an SSL certificate](https://github.com/deadlocker8/BudgetMaster/wiki/HTTPS)
+* Fill in the SSL settings
+  * `<path_to_keystore>` needs to be replaced with the path to the *.p12-file created in the previous step (The path can be relative to the location of the BudgetMaster executable or as absolute.)
+  * `<keystore_password>` needs to be replaced with the password you specified for the *.p12-file
+  * `<keystore_alias>` needs to be replaced with the alias you specified in the *.p12-file (specified by the `-name` option)
 
 ## 3. Start the BudgetMaster executable
 Login with the default Password `BudgetMaster`
