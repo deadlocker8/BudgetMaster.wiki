@@ -12,4 +12,10 @@
 
 ![new_transaction_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/light/new_transaction_2.png)
 
+![reports](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/light/reports.png)
+
+![filter_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/light/filter_1.png)
+
+![filter_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/light/filter_2.png)
+
 ![settings](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/light/settings.png)
