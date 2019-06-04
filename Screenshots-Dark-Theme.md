@@ -8,14 +8,20 @@
 
 ![transactions](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/transactions.png)
 
+![new_normal_transaction](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_normal_transaction.png)
+
 ![new_transaction_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_transaction_1.png)
 
 ![new_transaction_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_transaction_2.png)
+
+![new_transfer_transaction](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_transfer_transaction.png)
 
 ![reports](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/reports.png)
 
 ![filter_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/filter_1.png)
 
 ![filter_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/filter_2.png)
+
+![search](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/search.png)
 
 ![settings](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/settings.png)
