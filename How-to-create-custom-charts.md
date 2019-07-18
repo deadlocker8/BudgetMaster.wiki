@@ -1,17 +1,129 @@
-## 1. Open charts manage page
+## 1 Open charts manage page
 Navigate from home page, navbar or charts page to the charts manage page (e.g. https://localhost:9000/charts/manage).
 
-## 2. Create new chart
+## 2 Create new chart
 - Click the `New Chart` button
 - Choose a meaningful name
 
-## 3. Write the code
+## 3 Write the code
 Don't worry about writing JavaScript code. A lot is prepared in order to support you while writing custom charts.
 In the textarea named `script` you will see a pre-filled template for your chart.
 It looks like this:
-``
+```javascript
+/* This list will be dynamically filled with all the transactions between
+* the start and and date you select on the "Show Chart" page
+* and filtered according to your specified filter.
+* An example entry for this list can be found int the BudgetMaster wiki:
+* https://github.com/deadlocker8/BudgetMaster/wiki/How-to-create-custom-charts
+*/
+var transactionData = {};
+
+// Prepare your chart settings here (mandatory)
+var plotlyData = [{
+	x: [],
+	y: [],
+	type: 'bar'
+}];
+
+// Add your Plotly layout settings here (optional)
+var plotlyLayout = {};
+
+// Add your Plotly configuration settings here (optional)
+var plotlyConfig = {
+	showSendToCloud: false,
+	displaylogo: false,
+	showLink: false,
+	responsive: true
+};
+
+Plotly.newPlot('chart-canvas', plotlyData, plotlyLayout, plotlyConfig);
+```
+We will go to this step by step now.
+
+### 3.1 Getting data
+After finishing all steps and saving your new custom chart you will find it in the dropdown on the charts page.
+If you select your chart, choose a start and end date and optionally apply some filters and hit the `Show Chart` button, the BudgetMaster server will aggregate all transactions meeting your criteria.
+Afterwards your chart script will be loaded to the page and the variable `transactionData` defined in `var transactionData = [];` will be filled with these transactions. 
+
+The list will be filled with indiviudal transaction dictionaries.
+An entry representing a normal transaction will look like this:
+```json
+{
+    "ID": 1,
+    "amount": -100,
+    "date": "2019-07-31",
+    "account": {
+        "ID": 2,
+        "name": "Default Account",
+        "type": "CUSTOM"
+    },
+    "category": {
+        "ID": 1,
+        "name": "No Category",
+        "color": "#FFFFFF",
+        "type": "NONE"
+    },
+    "name": "test",
+    "description": "",
+    "tags": []
+}
+```
+**Note:** The amount of each transaction is denoted in cents.
+
+Recurring/repeating transactions will additionally include a complete `repeatingOption`:
+```json
+"repeatingOption": {
+    "ID": 33,
+    "startDate": "2019-06-22",
+    "modifier": {
+        "ID": 33,
+        "quantity": 1,
+        "localizationKey": "repeating.modifier.days"
+    },
+    "endOption": {
+        "times": 100,
+        "ID": 33,
+        "localizationKey": "repeating.end.key.afterXTimes"
+    }
+}
+```
+
+A transfer will look like this:
+```json
+{
+    "ID": 2,
+    "amount": -1500,
+    "date": "2019-07-18",
+    "account": {
+      "ID": 2,
+      "name": "Default Account",
+      "type": "CUSTOM"
+    },
+    "category": {
+      "ID": 1,
+      "name": "No Category",
+      "color": "#FFFFFF",
+      "type": "NONE"
+    },
+    "name": "My Transfer",
+    "description": "",
+    "tags": [],
+    "transferAccount": {
+      "ID": 3,
+      "name": "Savings Bank",
+      "type": "CUSTOM"
+    }
+}
+```
+**Note:** the field `transferAccount` describes the destination of the transfer.
+
+**Note:** There is currently no field called `type`that can be used to differentiate between normal, recurring and transfer transactions. In order to do so use the following characteristics:
+| Transaction type | `repeatingOption` | `transferAccount` |
+|------------------|-------------------|-------------------|
+| normal           | not existing      | not existing      |
+| recurring        | filled            | not existing      |
+| transfer         | not existing      | filled            |
 
 
 
-
-Note: You can't edit the default charts but you can view the source code to get an overview on how to create complex charts.
+**Note:** You can't edit the default charts but you can view the source code to get an overview on how to create complex charts.
