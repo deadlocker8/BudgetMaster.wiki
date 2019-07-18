@@ -117,13 +117,23 @@ A transfer will look like this:
 ```
 **Note:** the field `transferAccount` describes the destination of the transfer.
 
-**Note:** There is currently no field called `type`that can be used to differentiate between normal, recurring and transfer transactions. In order to do so use the following characteristics:
+**Note:** There is currently no field called `type`that can be used to differentiate between normal, recurring and transfer transactions. In order to do so use the following characteristics:  
+
 | Transaction type | `repeatingOption` | `transferAccount` |
 |------------------|-------------------|-------------------|
 | normal           | not existing      | not existing      |
 | recurring        | filled            | not existing      |
 | transfer         | not existing      | filled            |
 
+### 3.2 Creating the chart
+Once you retrieved the transaction data and performed all your magic calculation you are ready to create the visualization. BudgetMaster uses Plotly to generate the charts [https://plot.ly/javascript/](https://plot.ly/javascript/). In order to create your own chart please have a look at the massive plotly online documentation.  
 
+**Note:** In most cases it will not be necessary to edit the variables `plotlyLayout` an `plotlyConfig` so you can skip them.  
+
+**Important:** Please don't touch the last line `Plotly.newPlot('chart-canvas', plotlyData, plotlyLayout, plotlyConfig);` or edit any pre-defined variable names.  
+
+## 4 Save and Test
+Save your created chart, head over to the charts page, select your chart from the dropdown list and hit the `Show Chart` button. Does everything work as expected?  
+If you are having any troubles or no chart is shown at all than consier opening the JavaScript debug console provided by your browser (e.g. in Firefox you hit `F12` and switch to `console`) All errors will be displayed there.  
 
 **Note:** You can't edit the default charts but you can view the source code to get an overview on how to create complex charts.
