@@ -24,4 +24,17 @@
 
 ![search](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/search.png)
 
-![settings](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/settings.png)
+![hotkeys](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/hotkeys.png)
+
+![chart_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/chart_1.png)
+
+![chart_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/chart_2.png)
+
+![chart_3](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/chart_3.png)
+
+![chart_4](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/chart_4.png)
+
+![settings_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/settings_1.png)
+
+![settings_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/settings_2.png)
+
