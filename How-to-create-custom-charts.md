@@ -36,7 +36,7 @@ var plotlyConfig = {
 	responsive: true
 };
 
-Plotly.newPlot('chart-canvas', plotlyData, plotlyLayout, plotlyConfig);
+Plotly.newPlot('containerID', plotlyData, plotlyLayout, plotlyConfig);
 ```
 We will go to this step by step now.
 
