@@ -24,6 +24,10 @@
 
 ![search](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/search.png)
 
+![templates_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/templates_1.png)
+
+![templates_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/templates_2.png)
+
 ![hotkeys](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/hotkeys.png)
 
 ![chart_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/chart_1.png)
