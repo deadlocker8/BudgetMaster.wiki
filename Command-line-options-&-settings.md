@@ -1,4 +1,15 @@
 # Command line options
+## Custom directory
+From version `2.4.0` BudgetMaster is supporting a new command line option to override the default save directory, where your settings, database and automatic backups will be stored.
+
+In order to set the save directory to `C:/BudgetMaster` start BudgetMaster with the following command:  
+`java -jar BudgetMaster.jar --customFolder="C:/BudgetMaster"`
+
+**Note:** The specified path must be absolute!  
+**Note:** The specified folder and all parent directories will be created if they do not exist.
+
+
+***
 
 
 # Settings via settings.properties
@@ -41,16 +52,6 @@
 
 ## Use simple datepicker
 - **property**: `use.simple.datepicker=false`
-- **description**: If this option is enabled the default graphical pop-up datepicker is disabled when creating new transactions. Dates need to be entered manually instead. Allowed input formats are `DD.MM.YY`, `DD.MM.YYYY`, `DDMMYYYY` and `DDMMYY`. If only `DD.MM.YY` or `DDMMYY` is inserted the year is automatically converted to `XXYY`, where `XX` are the two digits of the current century (e.g. 20 for the years 2000 to 2099) and `YY` are the entered year value.
+- **description**: If this option is enabled the default graphical pop-up datepicker is disabled when creating new transactions. Dates need to be entered manually instead. Allowed input formats are `DD.MM.YY`, `DD.MM.YYYY`, `DDMMYYYY` and `DDMMYY`. If only `DD.MM.YY` or `DDMMYY` is inserted the year is automatically converted to `XXYY`, where `XX` are the two digits of the current century (e.g. 20 for the years 2000 to 2099) and `YY` are the entered year value. **Note**: If usinng recurring transactions the end date is no longer verified to be after start date.
 - **available since**: v2.5.0
 - **default**: `false`
-
-## Custom directory
-
-From version `2.4.0` BudgetMaster is supporting a new command line option to override the default save directory, where your settings, database and automatic backups will be stored.
-
-In order to set the save directory to `C:/BudgetMaster` start BudgetMaster with the following command:  
-`java -jar BudgetMaster.jar --customFolder="C:/BudgetMaster"`
-
-**Note:** The specified path must be absolute!  
-**Note:** The specified folder and all parent directories will be created if they do not exist.
