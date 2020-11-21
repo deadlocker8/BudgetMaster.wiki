@@ -9,4 +9,4 @@ Welcome to the BudgetMaster wiki!
 
 ## [Forgot Password](https://github.com/deadlocker8/BudgetMaster/wiki/Forgot-Password)
 
-## [Custom Directory](https://github.com/deadlocker8/BudgetMaster/wiki/Custom-Directory)
+## [Command line options and settings](https://github.com/deadlocker8/BudgetMaster/wiki/Command-line-options-&-settings)
