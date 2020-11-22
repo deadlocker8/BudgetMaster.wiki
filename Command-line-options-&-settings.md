@@ -1,4 +1,12 @@
 # Command line options
+## Forgot password
+If you accidentially forget your password, don't worry.
+All you have to do is start the BudgetMaster executable with a special command line argument:
+
+`java -jar <Path_to_BudgetMaster_executable> --resetPassword`
+
+This will reset the password to the default password ("BudgetMaster").
+
 ## Custom directory
 From version `2.4.0` BudgetMaster is supporting a new command line option to override the default save directory, where your settings, database and automatic backups will be stored.
 
