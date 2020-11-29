@@ -60,6 +60,6 @@ In order to set the save directory to `C:/BudgetMaster` start BudgetMaster with 
 
 ## Use simple datepicker
 - **property**: `budgetmaster.datepicker.simple=false`
-- **description**: If this option is enabled the default graphical pop-up datepicker is disabled when creating new transactions. Dates need to be entered manually instead. Allowed input formats are `DD.MM.YY`, `DD.MM.YYYY`, `DDMMYYYY` and `DDMMYY`. If only `DD.MM.YY` or `DDMMYY` is inserted the year is automatically converted to `XXYY`, where `XX` are the two digits of the current century (e.g. 20 for the years 2000 to 2099) and `YY` are the entered year value. **Note**: If usinng recurring transactions the end date is no longer verified to be after start date.
+- **description**: If this option is enabled the default graphical pop-up datepicker is disabled when creating new transactions. Dates need to be entered manually instead. Allowed input formats are `DD.MM.YY`, `DD.MM.YYYY`, `DDMMYYYY` and `DDMMYY`. If only `DD.MM.YY` or `DDMMYY` is inserted the year is automatically converted to `XXYY`, where `XX` are the two digits of the current century (e.g. 20 for the years 2000 to 2099) and `YY` are the entered year value. **Note**: If using recurring transactions the end date is no longer verified to be after start date.
 - **available since**: v2.5.0
 - **default**: `false`
