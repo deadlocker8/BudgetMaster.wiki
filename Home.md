@@ -10,3 +10,5 @@ Welcome to the BudgetMaster wiki!
 ## [Forgot Password](https://github.com/deadlocker8/BudgetMaster/wiki/Command-line-options-&-settings#forgot-password)
 
 ## [Command line options and settings](https://github.com/deadlocker8/BudgetMaster/wiki/Command-line-options-&-settings)
+
+## [Automatic backup](https://github.com/deadlocker8/BudgetMaster/wiki/Automatic-backup)
