@@ -18,7 +18,7 @@ Exports the BudgetMaster database as json file. The backups will be stored in `y
 Adds and commits the BudgetMaster database to a local git repository. This allows you to go back in history if needed.  
 The git repository will be located at `your_home_directory/Deadlocker/BudgetMaster/backups/git`.
 
-**Note:** git must be installed and available in path to allow this backup strategy to work.
+**Note:** git must NOT be installed
 
 ### Settings
 None
@@ -26,10 +26,10 @@ None
 ***
 
 ## Remote git repository
-Clones the specified remote repository to your file system. Pulls latest changes from remote. Adds and commits the BudgetMaster database to the local git repository and pushes the changes to the remote.  
+Clones the specified remote repository to your file system. Adds and commits the BudgetMaster database to the local git repository and pushes the changes to the remote.  
 The git repository will be located at `your_home_directory/Deadlocker/BudgetMaster/backups/git`.
 
-**Note:** git must be installed and available in path to allow this backup strategy to work.
+**Note:** git must NOT be installed
 
 ### Settings
 - `git server address` - The complete URL to the repository using `HTTPS` (e.g. `https://github.com/deadlocker8/BudgetMaster.git`)
