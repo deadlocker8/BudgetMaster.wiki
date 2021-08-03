@@ -34,8 +34,6 @@
 
 ![chart_3](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/chart_3.png)
 
-![chart_4](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/chart_4.png)
-
 ![statistics](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/statistics.png)
 
 ![settings_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/settings_1.png)
