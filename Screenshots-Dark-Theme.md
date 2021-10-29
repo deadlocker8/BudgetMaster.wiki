@@ -12,8 +12,6 @@
 
 ![new_transaction_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_transaction_1.png)
 
-![new_transaction_2](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_transaction_2.png)
-
 ![new_transfer_transaction](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_transfer_transaction.png)
 
 ![reports](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/reports.png)
