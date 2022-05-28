@@ -37,11 +37,12 @@ Login with the default Password `BudgetMaster`
 ### 2. Prepare general settings in docker-compose.yaml
 * Open the file `docker-compose.yaml` with your default text editor
 * Adjust the settings of the BudgetMaster container to your needs (e.g. the volume mount destinations)
-* [Get an SSL certificate](https://github.com/deadlocker8/BudgetMaster/wiki/HTTPS)
-  * Fill in the SSL settings
-    * `<path_to_keystore>` needs to be replaced with the path to the *.p12-file created in the previous step (The path can be relative to the location of the BudgetMaster executable or as absolute.)
-    * `<keystore_password>` needs to be replaced with the password you specified for the *.p12-file
-    * `<keystore_alias>` needs to be replaced with the alias you specified in the *.p12-file (specified by the `-name` option)
+* [Get an SSL certificate](https://github.com/deadlocker8/BudgetMaster/wiki/HTTPS) and enable SSL (highly recommended!)
+  * Add the SSL settings to `environment` section of the BudgetMaster container inside the docker-compose.yaml
+    * Set `security.require-ssl` to `true`
+    * `server.ssl.key-store` needs to point to the path to the *.p12-file created in the previous step (The path can be relative to the location of the BudgetMaster executable or as absolute.)
+    * `server.ssl.key-store` needs to be set to the password you specified for the *.p12-file
+    * `server.ssl.keyAlias` needs to be set to the alias you specified in the *.p12-file (specified by the `-name` option)
   * [Further information about all command line options and settings](https://github.com/deadlocker8/BudgetMaster/wiki/Command-line-options-&-settings)
 
 ### 3. Start BudgetMaster via docker-compose
