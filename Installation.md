@@ -1,14 +1,23 @@
 # Installation
 
+⚠️ BudgetMaster no longer uses a H2 database to store your data.  
+❗ Starting with BudgetMaster v2.10.0 a PostgreSQL backend is used. Therefore **a postgres database must be provided**. ❗  
+You can either provide one by yourself or use docker-compose.
+
+If you use BudgetMaster before v2.10.0 a **migration helper** is automatically opened upon first start of BudgetMaster v2.10.0. This helper allows you to completly migrate your existing data from your H2 database to the PostgreSQL database. Your originally H2 database remains untoched and in place in case you need it again.
+
 ## Run from command line
 
-### 1. Start the BudgetMaster executable
+### 1. Create a new empty postgres database
+
+### 2. Start the BudgetMaster executable
 The start will fail but don't panic! This is intended because we have not provided a valid settings file yet.
 BudgetMaster will automatically create a default settings file on first start.
 
-### 2. Prepare general settings
+### 3. Prepare general settings
 * Navigate to `your_home_directory/Deadlocker/BudgetMaster/`
 * Open the file `settings.properties` with your default text editor
+* Fill in the database settings
 * Change the server port if you want
 * [Get an SSL certificate](https://github.com/deadlocker8/BudgetMaster/wiki/HTTPS)
 * Fill in the SSL settings
@@ -17,15 +26,15 @@ BudgetMaster will automatically create a default settings file on first start.
   * `<keystore_alias>` needs to be replaced with the alias you specified in the *.p12-file (specified by the `-name` option)
 * [Further information about all command line options and settings](https://github.com/deadlocker8/BudgetMaster/wiki/Command-line-options-&-settings)
 
-### 3. Start the BudgetMaster executable
+### 4. Start the BudgetMaster executable
 Login with the default Password `BudgetMaster`
 
-### 4. Setup BudgetMaster
+### 5. Setup BudgetMaster
 * Switch to the settings page
 * Immediately change your password so that it no longer equals the default one
 * Choose your additional settings
 
-### 5. DONE!
+### 6. DONE!
 
 ## Run with docker-compose
 
