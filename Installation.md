@@ -32,7 +32,7 @@ Login with the default Password `BudgetMaster`
 ### 1 Build the docker image
 * Place the Dockerfile and the BudgetMasterServer.jar inside a new empty folder
 * Switch to that folder
-* Build the image with the following command: `docker build . -t deadlocker8/budgetmaster:latest --pull`.
+* Build the image with the following command: `docker build . -t deadlocker8/budgetmaster:latest --pull`
 
 ### 2. Prepare general settings in docker-compose.yaml
 * Open the file `docker-compose.yaml` with your default text editor
