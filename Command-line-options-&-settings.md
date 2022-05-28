@@ -27,6 +27,44 @@ In order to set the save directory to `C:/BudgetMaster` start BudgetMaster with 
 - **available since**: v2.0.0
 - **default**: `9000`
 
+## Database settings
+### Database type
+- **property**: `budgetmaster.database.type=postgresql`
+- **description** Specifies the database type to use.
+- **available since**: v2.10.0
+- **default**: `postgresql`
+- **possible values**: `postgresql` and `mariadb` (untested)
+
+### Database hostmame
+- **property**: `budgetmaster.database.hostname=localhost`
+- **description** Specifies the database hostname to connect to.
+- **available since**: v2.10.0
+- **default**: `localhost`
+
+### Database port
+- **property**: `budgetmaster.database.port=5432`
+- **description** Specifies the database port to connect to.
+- **available since**: v2.10.0
+- **default**: `5432`
+
+### Database name
+- **property**: `budgetmaster.database.databaseName=budgetmaster`
+- **description** Specifies the database to connect to.
+- **available since**: v2.10.0
+- **default**: `budgetmaster`
+
+### Database user
+- **property**: `budgetmaster.database.username=budgetmaster`
+- **description** Specifies the user for the database connection.
+- **available since**: v2.10.0
+- **default**: `budgetmaster`
+
+### Database password
+- **property**: `budgetmaster.database.password=BudgetMaster`
+- **description** Specifies the password for the database connection.
+- **available since**: v2.10.0
+- **default**: `BudgetMaster`
+
 ## SSL settings
 ### Keystore type
 - **property**: `server.ssl.keyStoreType=PKCS12`
