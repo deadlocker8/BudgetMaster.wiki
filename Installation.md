@@ -39,8 +39,9 @@ Login with the default Password `BudgetMaster`
 ## Run with docker-compose
 
 ### 1 Build the docker image
-* Place the Dockerfile and the BudgetMasterServer.jar inside a new empty folder
-* Switch to that folder
+* Check out the BudgetMaster repository
+* Switch to th repo folder
+* Compile the project `mvn package -U -f pom.xml`
 * Build the image with the following command: `docker build . -t deadlocker8/budgetmaster:latest --pull`
 
 ### 2. Prepare general settings in docker-compose.yaml
