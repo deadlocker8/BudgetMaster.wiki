@@ -4,7 +4,9 @@
 ❗ Starting with BudgetMaster v2.10.0 a PostgreSQL backend is used. Therefore **a postgres database must be provided**. ❗  
 You can either provide one by yourself or use docker-compose.
 
-If you use BudgetMaster before v2.10.0 a **migration helper** is automatically opened upon first start of BudgetMaster v2.10.0. This helper allows you to completly migrate your existing data from your H2 database to the PostgreSQL database. Your originally H2 database remains untoched and in place in case you need it again.
+If you used BudgetMaster before v2.10.0 a **migration helper** is automatically opened upon first start of BudgetMaster v2.10.0. This helper allows you to completly migrate your existing data from your H2 database to the PostgreSQL database. Your originally H2 database remains untoched and in place in case you need it again.
+
+❗ BudgetMaster v2.11.0 ist the last release providing the automatic database migrator ❗
 
 ## Run from command line
 
