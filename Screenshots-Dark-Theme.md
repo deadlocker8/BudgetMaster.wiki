@@ -14,6 +14,8 @@
 
 ![new_transfer_transaction](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/new_transfer_transaction.png)
 
+![csv_import](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/csv_import.png)
+
 ![reports](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/reports.png)
 
 ![filter_1](https://github.com/deadlocker8/BudgetMaster/blob/master/build/screenshots/dark/filter_1.png)
