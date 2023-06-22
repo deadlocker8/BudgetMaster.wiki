@@ -73,7 +73,7 @@ In order to set the save directory to `C:/BudgetMaster` start BudgetMaster with 
 - **default**: `PKCS12`
 
 ### Enable SSL
-- **property**: `security.require-ssl=true`
+- **property**: `server.ssl.enabled=true`
 - **description**: Enables/disables SSL encrypted communication between your browser and the server.
 - **available since**: v2.0.0
 - **default**: `false`
